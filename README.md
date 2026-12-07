@@ -47,7 +47,7 @@ No manual Python setup or terminal commands required:
 ### For Developers (Manual CLI Setup)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/discord-live-voice-translator.git
+git clone https://github.com/cengi7/discord-live-voice-translator.git
 cd discord-live-voice-translator
 pip install -r requirements.txt
 
