@@ -47,7 +47,7 @@ Komut satırı veya manuel Python kurulumu gerektirmez:
 ### Geliştiriciler İçin Kurulum (Terminal)
 
 ```bash
-git clone https://github.com/KULLANICI_ADINIZ/discord-live-voice-translator.git
+git clone https://github.com/cengi7/discord-live-voice-translator.git
 cd discord-live-voice-translator
 pip install -r requirements.txt
 
