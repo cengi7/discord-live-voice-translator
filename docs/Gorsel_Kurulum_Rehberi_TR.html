@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord Canlı Sesli Çevirmen v3 Turbo — Kurulum Rehberi</title>
+<style>
+  :root {
+    --bg: #1e1f22; --card: #2b2d31; --card-alt: #313338;
+    --blurple: #5865F2; --green: #23a55a; --amber: #f0b232;
+    --text: #f2f3f5; --muted: #b5bac1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 32px 16px; }
+  .container { max-width: 880px; margin: 0 auto; }
+  .hero { background: linear-gradient(135deg, #5865F2 0%, #3b44b0 100%); padding: 28px 32px; border-radius: 14px; margin-bottom: 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+  .hero h1 { margin: 0 0 8px 0; font-size: 26px; }
+  .hero p { margin: 0; color: #e3e6ff; font-size: 15px; }
+  .card { background: var(--card); border-radius: 12px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #383a40; }
+  .badge { display: inline-block; background: var(--blurple); color: #fff; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; margin-bottom: 8px; }
+  h2 { margin: 4px 0 12px 0; font-size: 19px; color: #fff; }
+  p, li { color: var(--muted); font-size: 14.5px; }
+  strong { color: #fff; }
+  .ok-box { background: rgba(35,165,90,0.14); border-left: 4px solid var(--green); padding: 14px 16px; border-radius: 8px; margin: 12px 0; }
+  .warn-box { background: rgba(240,178,50,0.13); border-left: 4px solid var(--amber); padding: 14px 16px; border-radius: 8px; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #3f4147; }
+  th { background: var(--card-alt); color: #fff; }
+  td { color: var(--muted); }
+  a.btn { display: inline-block; background: var(--blurple); color: #fff; text-decoration: none; font-weight: 600; padding: 9px 16px; border-radius: 6px; margin-top: 6px; font-size: 14px; }
+  code { background: #1e1f22; color: #00a8fc; padding: 2px 7px; border-radius: 4px; font-family: Consolas, monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <h1>⚡ Discord Canlı Sesli Çevirmen v3 Turbo (TR ⇄ US)</h1>
+    <p>Türkçe konuşun, karşı tarafa doğal Amerikan İngilizcesi gitsin; İngilizce konuşulsun, kulaklığınıza anında Türkçe ses ve canlı altyazı gelsin.</p>
+  </div>
+
+  <div class="card">
+    <span class="badge">Adım 1 &bull; 2 Dakika</span>
+    <h2>Tek Tıkla Kurulum ve Hızlı Ses Testi</h2>
+    <ol>
+      <li><strong>ZIP'i Klasöre Çıkartın:</strong> İndirdiğiniz ZIP dosyasına sağ tıklayıp <strong>Tümünü Ayıkla (Klasöre Çıkart)</strong> deyin.</li>
+      <li><strong>Kurulumu Başlatın:</strong> Klasördeki <code>1_TR_Kurulumu_Baslat.bat</code> dosyasına çift tıklayın. Python ve ses motorlarını otomatik kurar, Masaüstünüze kısayol ekler ve programı açar.</li>
+      <li><strong>Anında Kulaklık Testi:</strong> Programdaki <strong>🔊 Dinle</strong> butonlarına basarak veya <strong>Hızlı Deneme Modu</strong>'nu seçerek sanal kablo kurmadan önce sesleri hemen test edin.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="badge">Adım 2 &bull; Mod Seçimi</span>
+    <h2>Tek Yönlü Mod mu, Çift Yönlü Mod mu?</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Kullanım Senaryosu</th>
+          <th>Seçilecek Mod</th>
+          <th>Gerekli Ücretsiz Sürücü</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Sadece sende program varsa</strong> (Karşı taraf normal Discord kullanır)</td>
+          <td><strong>Çift Yönlü Discord</strong></td>
+          <td><strong>VB-CABLE</strong> + <strong>HI-FI Cable</strong></td>
+        </tr>
+        <tr>
+          <td><strong>İkinizde de program varsa</strong> (Önerilen &amp; En Düşük Gecikme)</td>
+          <td><strong>Tek Yönlü Discord</strong></td>
+          <td>Sadece <strong>VB-CABLE</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p><a class="btn" href="https://vb-audio.com/Cable/" target="_blank">vb-audio.com/Cable İndirme Sayfasını Aç</a></p>
+    <p><em>Not: İndirdiğiniz sürücü ZIP dosyalarını klasöre çıkartıp <code>Setup_x64.exe</code> dosyalarına <strong>Sağ Tık &rarr; Yönetici Olarak Çalıştır</strong> diyerek kurun ve bilgisayarınızı 1 kez yeniden başlatın.</em></p>
+  </div>
+
+  <div class="card">
+    <span class="badge">Adım 3 &bull; Discord Ayarları</span>
+    <h2>Discord Ses ve Görüntü Yapılandırması</h2>
+    <p><strong>Discord &rarr; Kullanıcı Ayarları (Çark) &rarr; Ses ve Görüntü</strong> menüsüne girin:</p>
+    <ul>
+      <li><strong>Mikrofon (Giriş Aygıtı):</strong> <code>VB-Audio Virtual Cable (CABLE Output)</code> seçin.</li>
+      <li><strong>Hoparlör (Çıkış Aygıtı):</strong>
+        <ul>
+          <li><strong>Çift Yönlü Modda:</strong> <code>VB-Audio Hi-Fi Cable (Hi-Fi Cable Input)</code> seçin.</li>
+          <li><strong>Tek Yönlü Modda:</strong> Kendi gerçek <strong>Kulaklığınız</strong> seçili kalsın.</li>
+        </ul>
+      </li>
+    </ul>
+    <div class="warn-box">
+      <strong>Sesin Kesilmemesi İçin Çok Önemli 2 Discord Ayarı:</strong><br>
+      1. <strong>Giriş Profili</strong> bölümünden <strong>Stüdyo</strong> seçeneğini işaretleyin (Krisp gürültü engellemeyi kapatarak yapay zeka sesinin yutulmasını önler).<br>
+      2. <strong>Giriş Modu</strong> "Ses Etkinliği" olsun; <em>Giriş duyarlılığını otomatik belirle</em> ayarını kapatıp çubuğu <strong>-70 dB</strong> civarına çekin.
+    </div>
+  </div>
+</div>
+</body>
+</html>

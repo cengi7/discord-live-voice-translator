@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1f22"/>
+      <stop offset="55%" stop-color="#2b2d31"/>
+      <stop offset="100%" stop-color="#3b429f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#23a55a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="212" width="960" height="8" rx="4" fill="url(#accent)"/>
+  <circle cx="95" cy="110" r="56" fill="#5865F2"/>
+  <rect x="81" y="74" width="28" height="46" rx="14" fill="#ffffff"/>
+  <path d="M 71 102 A 24 24 0 0 0 119 102" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="95" y1="126" x2="95" y2="144" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="79" y1="144" x2="111" y2="144" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="132" cy="144" r="18" fill="#23a55a" stroke="#1e1f22" stroke-width="4"/>
+  <polygon points="134,132 125,145 132,145 129,156 140,143 133,143" fill="#ffeb82"/>
+  <text x="180" y="88" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="33" font-weight="800">Discord Live Voice Translator v3 Turbo</text>
+  <text x="180" y="124" fill="#dbdee1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="500">Real-Time Bidirectional AI Voice Bridge  •  Turkish ⇄ US English</text>
+  <rect x="180" y="146" width="165" height="32" rx="8" fill="#5865F2"/>
+  <text x="262" y="167" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" text-anchor="middle">⚡ Parallel Turbo Engine</text>
+  <rect x="357" y="146" width="185" height="32" rx="8" fill="#23a55a"/>
+  <text x="449" y="167" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" text-anchor="middle">🎙️ Studio Warmth DSP</text>
+  <rect x="554" y="146" width="195" height="32" rx="8" fill="#4e5058"/>
+  <text x="651" y="167" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" text-anchor="middle">🇹🇷 Türkçe &amp; 🇺🇸 English UI</text>
+</svg>

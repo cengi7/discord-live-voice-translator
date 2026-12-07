@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discord Live Voice Translator v3 Turbo — Setup Guide</title>
+<style>
+  :root {
+    --bg: #1e1f22; --card: #2b2d31; --card-alt: #313338;
+    --blurple: #5865F2; --green: #23a55a; --amber: #f0b232;
+    --text: #f2f3f5; --muted: #b5bac1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 32px 16px; }
+  .container { max-width: 880px; margin: 0 auto; }
+  .hero { background: linear-gradient(135deg, #5865F2 0%, #3b44b0 100%); padding: 28px 32px; border-radius: 14px; margin-bottom: 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+  .hero h1 { margin: 0 0 8px 0; font-size: 26px; }
+  .hero p { margin: 0; color: #e3e6ff; font-size: 15px; }
+  .card { background: var(--card); border-radius: 12px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #383a40; }
+  .badge { display: inline-block; background: var(--blurple); color: #fff; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; margin-bottom: 8px; }
+  h2 { margin: 4px 0 12px 0; font-size: 19px; color: #fff; }
+  p, li { color: var(--muted); font-size: 14.5px; }
+  strong { color: #fff; }
+  .ok-box { background: rgba(35,165,90,0.14); border-left: 4px solid var(--green); padding: 14px 16px; border-radius: 8px; margin: 12px 0; }
+  .warn-box { background: rgba(240,178,50,0.13); border-left: 4px solid var(--amber); padding: 14px 16px; border-radius: 8px; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #3f4147; }
+  th { background: var(--card-alt); color: #fff; }
+  td { color: var(--muted); }
+  a.btn { display: inline-block; background: var(--blurple); color: #fff; text-decoration: none; font-weight: 600; padding: 9px 16px; border-radius: 6px; margin-top: 6px; font-size: 14px; }
+  code { background: #1e1f22; color: #00a8fc; padding: 2px 7px; border-radius: 4px; font-family: Consolas, monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <h1>⚡ Discord Live Voice Translator v3 Turbo (US ⇄ TR)</h1>
+    <p>Speak US English naturally &mdash; your friend hears warm Turkish, and you hear natural US English with live on-screen subtitles.</p>
+  </div>
+
+  <div class="card">
+    <span class="badge">Step 1 &bull; 2 Minutes</span>
+    <h2>One-Click Setup &amp; Instant Voice Preview</h2>
+    <ol>
+      <li><strong>Extract the ZIP:</strong> Right-click the downloaded ZIP archive and choose <strong>Extract All...</strong></li>
+      <li><strong>Run Setup:</strong> Double-click <code>1_US_Start_Setup.bat</code>. It silently sets up Python &amp; neural audio packages, adds a <strong>Discord Voice Translator</strong> shortcut to your Desktop, and launches the app.</li>
+      <li><strong>Instant Headphones Test:</strong> Click the <strong>🔊 Preview</strong> buttons or choose <strong>Quick Test Mode</strong> to test translation right in your headphones before configuring Discord!</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="badge">Step 2 &bull; Choose Your Mode</span>
+    <h2>One-Way Mode vs. Two-Way Mode</h2>
+    <div class="ok-box">
+      <strong>Recommended &mdash; If BOTH you and your Turkish friend run the app:</strong><br>
+      Both of you should select <strong>One-Way Discord Mode</strong>! You only need <strong>1 virtual cable (VB-Cable)</strong>, your Discord Speaker stays set to your normal headphones, and latency is cut in half.
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Mode to Select</th>
+          <th>Free Driver Needed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Both friends run the app</strong> (Lowest latency)</td>
+          <td><strong>One-Way Discord Mode</strong></td>
+          <td>Only <strong>VB-CABLE</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Only you run the app</strong> (Friend uses plain Discord)</td>
+          <td><strong>Two-Way Discord Mode</strong></td>
+          <td><strong>VB-CABLE</strong> + <strong>HI-FI Cable</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p><a class="btn" href="https://vb-audio.com/Cable/" target="_blank">Download Free VB-Audio Virtual Cables</a></p>
+    <p><em>Note: Extract the driver ZIP, <strong>Right-click</strong> <code>Setup_x64.exe</code> &rarr; <strong>Run as administrator</strong> &rarr; <strong>Install Driver</strong>, and restart your PC once.</em></p>
+  </div>
+
+  <div class="card">
+    <span class="badge">Step 3 &bull; Discord Settings</span>
+    <h2>Configure Discord Voice &amp; Video</h2>
+    <p>Open <strong>Discord &rarr; User Settings (Gear Icon) &rarr; Voice &amp; Video</strong>:</p>
+    <ul>
+      <li><strong>Microphone (Input Device):</strong> Select <code>VB-Audio Virtual Cable (CABLE Output)</code></li>
+      <li><strong>Speaker (Output Device):</strong>
+        <ul>
+          <li>In <strong>One-Way Mode</strong>: Keep your <strong>Real Headphones</strong> selected!</li>
+          <li>In <strong>Two-Way Mode</strong>: Select <code>VB-Audio Hi-Fi Cable (Hi-Fi Cable Input)</code></li>
+        </ul>
+      </li>
+    </ul>
+    <div class="warn-box">
+      <strong>2 Critical Discord Tweaks (Prevent Clipped Audio):</strong><br>
+      1. Under <strong>Input Profile</strong>, select <strong>Studio</strong> (or disable <em>Krisp Noise Suppression</em>) so Discord never mutes the neural voice.<br>
+      2. Ensure Input Mode is <strong>Voice Activity</strong>, turn OFF <em>Automatically determine input sensitivity</em>, and drag the slider to <strong>-70 dB</strong>.
+    </div>
+  </div>
+</div>
+</body>
+</html>
